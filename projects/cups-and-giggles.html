@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cups and Giggles · Sedem Quame Amekpewu</title>
+    <meta
+      name="description"
+      content="Case study for Cups and Giggles, a social guessing game concept by Sedem Quame Amekpewu."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../assets/css/main.css" />
+    <link rel="icon" href="../images/portraits/sedem_professional_pixar_picture.jpeg" type="image/jpeg" />
+  </head>
+  <body class="project-page">
+    <header class="project-header">
+      <div class="contain project-hero-layout">
+        <div class="project-hero-copy">
+          <a class="back-link" href="../index.html">← Back to portfolio</a>
+          <p class="eyebrow">Party Game · 2026</p>
+          <h1>Cups and Giggles</h1>
+          <p class="lede">
+            Cups and Giggles is a mobile-first social guessing game built around party rooms, themed trivia decks, and live
+            multiplayer rounds. I shaped both the player experience and the backend plan for realtime lobbies, scoring, and
+            content delivery.
+          </p>
+          <div class="project-meta">
+            <article>
+              <p class="tiny-label">Role</p>
+              <p>Product Designer & Full-Stack Game Engineer</p>
+            </article>
+            <article>
+              <p class="tiny-label">Timeline</p>
+              <p>2026</p>
+            </article>
+            <article>
+              <p class="tiny-label">Stack</p>
+              <p>Flutter, Fastify, Go, PostgreSQL, Redis</p>
+            </article>
+            <article>
+              <p class="tiny-label">Impact</p>
+              <p>Live room flows · Category pipeline · Multiplayer architecture</p>
+            </article>
+          </div>
+          <div class="project-links">
+            <a class="btn btn-primary" href="mailto:sedem.amekpewu.3@gmail.com?subject=Cups%20and%20Giggles%20Walkthrough">
+              Request walkthrough
+            </a>
+          </div>
+        </div>
+        <figure class="project-hero-media" data-elevation="2">
+          <div class="project-media-frame">
+            <img
+              src="../images/apps/cups-and-giggles-home.png"
+              alt="Cups and Giggles home screen showing party actions, featured players, and game categories."
+              width="508"
+              height="1600"
+            />
+          </div>
+          <figcaption>The product opens directly into party actions, featured mixes, and the quick-play modes that drive reuse.</figcaption>
+        </figure>
+      </div>
+    </header>
+
+    <main>
+      <section class="project-section contain">
+        <h2>Player experience</h2>
+        <p>
+          Cups and Giggles is designed as a party-first guessing game. Players can host or join a room in seconds, choose a
+          theme, and move through short competitive rounds that work equally well for solo play, remote friends, or
+          in-person groups sharing the same session.
+        </p>
+      </section>
+
+      <section class="project-section contain project-grid">
+        <div class="card" data-elevation="1">
+          <h3>Modes and categories</h3>
+          <ul>
+            <li>Supports themed decks spanning pop culture, film, games, and public figures.</li>
+            <li>Extends beyond standard trivia into charades, pictionary, multiple choice, and image-based guessing.</li>
+            <li>Uses obscured imagery and clue-driven prompts so the same content can power multiple game modes.</li>
+          </ul>
+        </div>
+        <div class="card" data-elevation="1">
+          <h3>Realtime multiplayer</h3>
+          <ul>
+            <li>Players create or join rooms with short shareable codes and clear ready-state feedback.</li>
+            <li>Scores, countdowns, and round transitions are synchronized through a dedicated realtime gateway.</li>
+            <li>Global, weekly, and friends leaderboards keep the competition alive beyond a single party session.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="project-section contain">
+        <h2>System design</h2>
+        <div class="callout">
+          <p>
+            A custom content pipeline turns source data into playable decks, so new categories can be imported, processed,
+            and served without hand-authoring every question and image asset.
+          </p>
+        </div>
+      </section>
+
+      <section class="project-section contain">
+        <h2>Architecture snapshot</h2>
+        <div class="project-grid">
+          <div class="card" data-elevation="1">
+            <p class="tiny-label">Mobile client</p>
+            <p>Flutter frontend with animated navigation, cached images, and hooks for sign-in, ads, and purchases.</p>
+          </div>
+          <div class="card" data-elevation="1">
+            <p class="tiny-label">Core services</p>
+            <p>Fastify handles auth, content, and profile APIs while Go manages low-latency room events and gameplay state.</p>
+          </div>
+          <div class="card" data-elevation="1">
+            <p class="tiny-label">Data layer</p>
+            <p>PostgreSQL stores users, scores, and question data, while Redis holds room state and live leaderboard updates.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="project-section contain">
+        <h2>Selected screens</h2>
+        <div class="project-gallery">
+          <figure data-elevation="1">
+            <div class="project-media-frame">
+              <img
+                src="../images/apps/cups-and-giggles-home.png"
+                alt="Cups and Giggles home screen with featured game modes and quick play navigation."
+                loading="lazy"
+                width="508"
+                height="1600"
+              />
+            </div>
+            <figcaption>The home screen leads with play options instead of dense menus to keep the app party-ready.</figcaption>
+          </figure>
+          <figure data-elevation="1">
+            <div class="project-media-frame">
+              <img
+                src="../images/apps/cups-and-giggles-lobby.png"
+                alt="Cups and Giggles multiplayer lobby with room code, invite controls, and player status list."
+                loading="lazy"
+                width="672"
+                height="1600"
+              />
+            </div>
+            <figcaption>Lobby design prioritizes code sharing, player readiness, and clear host controls before a match starts.</figcaption>
+          </figure>
+          <figure data-elevation="1">
+            <div class="project-media-frame">
+              <img
+                src="../images/apps/cups-and-giggles-leaderboard.png"
+                alt="Cups and Giggles leaderboard showing ranked players and score totals."
+                loading="lazy"
+                width="332"
+                height="1600"
+              />
+            </div>
+            <figcaption>Leaderboard views extend the loop from one-off matches into an ongoing social competition.</figcaption>
+          </figure>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="contain">
+        <p>© <span id="year"></span> Sedem Quame Amekpewu · Cups and Giggles</p>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>

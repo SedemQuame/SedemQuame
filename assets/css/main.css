@@ -486,7 +486,28 @@ body::-webkit-scrollbar-thumb {
   border: 1px solid var(--border);
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+  justify-content: flex-start;
+  gap: 18px;
+  overflow: hidden;
+}
+
+.project-card-media {
+  margin: -24px -24px 0;
+  padding: 18px;
+  min-height: 240px;
+  border-bottom: 1px solid var(--border);
+  background: radial-gradient(circle at top, rgba(37, 99, 235, 0.18), rgba(15, 23, 42, 0.04));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.project-card-media img {
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 260px;
+  display: block;
 }
 
 .project-links {
@@ -620,6 +641,68 @@ body::-webkit-scrollbar-thumb {
   height: 100%;
 }
 
+.project-hero-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(320px, 0.9fr);
+  gap: 40px;
+  align-items: start;
+}
+
+.project-hero-copy {
+  min-width: 0;
+}
+
+.project-hero-media {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--border);
+  border-radius: calc(var(--radius) + 4px);
+  background: linear-gradient(160deg, rgba(37, 99, 235, 0.08), rgba(15, 23, 42, 0.04));
+}
+
+.project-media-frame {
+  min-height: 320px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: calc(var(--radius) - 4px);
+  padding: 16px;
+}
+
+.project-media-frame img {
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 520px;
+  display: block;
+}
+
+.project-hero-media figcaption,
+.project-gallery figcaption {
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.project-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+}
+
+.project-gallery figure {
+  margin: 0;
+  padding: 18px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.project-gallery .project-media-frame {
+  min-height: 280px;
+}
+
 .cert-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -667,6 +750,10 @@ body::-webkit-scrollbar-thumb {
     margin-bottom: 32px;
     justify-content: flex-start;
   }
+
+  .project-hero-layout {
+    grid-template-columns: 1fr;
+  }
 }
 
 @media (max-width: 600px) {
@@ -682,6 +769,19 @@ body::-webkit-scrollbar-thumb {
   .blog-grid,
   .card-grid {
     grid-template-columns: 1fr;
+  }
+
+  .project-card-media {
+    min-height: 220px;
+  }
+
+  .project-media-frame {
+    min-height: 240px;
+    padding: 12px;
+  }
+
+  .project-gallery figure {
+    padding: 14px;
   }
 
   .timeline {

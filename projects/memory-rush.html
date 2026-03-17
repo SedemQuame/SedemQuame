@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Memory Rush · Sedem Quame Amekpewu</title>
+    <meta
+      name="description"
+      content="Case study for Memory Rush, a mobile-first memory puzzle game by Sedem Quame Amekpewu."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../assets/css/main.css" />
+    <link rel="icon" href="../images/portraits/sedem_professional_pixar_picture.jpeg" type="image/jpeg" />
+  </head>
+  <body class="project-page">
+    <header class="project-header">
+      <div class="contain project-hero-layout">
+        <div class="project-hero-copy">
+          <a class="back-link" href="../index.html">← Back to portfolio</a>
+          <p class="eyebrow">Puzzle Game · 2026</p>
+          <h1>Memory Rush</h1>
+          <p class="lede">
+            Memory Rush is a fast-session puzzle game where players memorize a flashing route, retrace it by swipe, and
+            chase longer combo streaks as the grid expands. I designed the scoring system, progression curve, and mobile UX
+            around quick repeat play.
+          </p>
+          <div class="project-meta">
+            <article>
+              <p class="tiny-label">Role</p>
+              <p>Solo Game Developer</p>
+            </article>
+            <article>
+              <p class="tiny-label">Timeline</p>
+              <p>2026</p>
+            </article>
+            <article>
+              <p class="tiny-label">Stack</p>
+              <p>Unity, C#, Mobile UI/UX</p>
+            </article>
+            <article>
+              <p class="tiny-label">Impact</p>
+              <p>3x3 to 5x5+ scaling · Hint system · Leaderboard-ready scoring</p>
+            </article>
+          </div>
+          <div class="project-links">
+            <a class="btn btn-primary" href="mailto:sedem.amekpewu.3@gmail.com?subject=Memory%20Rush%20Playtest">
+              Request playtest build
+            </a>
+          </div>
+        </div>
+        <figure class="project-hero-media" data-elevation="2">
+          <div class="project-media-frame">
+            <img
+              src="../images/apps/memory-rush-gameplay.png"
+              alt="Memory Rush gameplay board with glowing tiles indicating the memorized path."
+              width="1024"
+              height="1024"
+            />
+          </div>
+          <figcaption>Each round asks the player to study the path, then reproduce it precisely under growing pressure.</figcaption>
+        </figure>
+      </div>
+    </header>
+
+    <main>
+      <section class="project-section contain">
+        <h2>Core mechanic</h2>
+        <p>
+          The gameplay is intentionally simple to learn: watch the path light up, remember the sequence, and retrace it in
+          one smooth motion. The challenge comes from increasing board size, faster pacing, and the need to stay accurate if
+          you want to preserve a scoring streak.
+        </p>
+      </section>
+
+      <section class="project-section contain project-grid">
+        <div class="card" data-elevation="1">
+          <h3>Difficulty design</h3>
+          <ul>
+            <li>Starts with approachable 3x3 boards and grows toward dense 5x5+ memory grids.</li>
+            <li>Supports Easy, Medium, and Hard settings to tune speed, pattern complexity, and cognitive load.</li>
+            <li>Uses procedurally generated paths so repeat sessions feel fresh instead of scripted.</li>
+          </ul>
+        </div>
+        <div class="card" data-elevation="1">
+          <h3>Retention systems</h3>
+          <ul>
+            <li>Combo scoring rewards long streaks of precise play and gives leaderboard runs a clear skill expression.</li>
+            <li>Hints help recover from difficult sequences without removing the challenge entirely.</li>
+            <li>Offline play, optional ads, and a one-time ad-free upgrade support both casual and committed players.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="project-section contain">
+        <h2>Product decisions</h2>
+        <div class="project-grid">
+          <div class="card" data-elevation="1">
+            <p class="tiny-label">Controls</p>
+            <p>Built around one-handed swipe input so the puzzle feels native to short mobile sessions.</p>
+          </div>
+          <div class="card" data-elevation="1">
+            <p class="tiny-label">Presentation</p>
+            <p>Used bright orange and green contrast to make the memorized route readable at a glance during fast play.</p>
+          </div>
+          <div class="card" data-elevation="1">
+            <p class="tiny-label">Replay value</p>
+            <p>Leaderboard hooks and procedural patterns push players to improve their runs instead of just completing a level.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="project-section contain">
+        <h2>Selected screens</h2>
+        <div class="project-gallery">
+          <figure data-elevation="1">
+            <div class="project-media-frame">
+              <img
+                src="../images/apps/memory-rush-main-menu.png"
+                alt="Memory Rush main menu with a start button and leaderboard shortcut."
+                loading="lazy"
+                width="1024"
+                height="1024"
+              />
+            </div>
+            <figcaption>The front door is intentionally minimal so players can jump into a session immediately.</figcaption>
+          </figure>
+          <figure data-elevation="1">
+            <div class="project-media-frame">
+              <img
+                src="../images/apps/memory-rush-gameplay.png"
+                alt="Memory Rush gameplay interface with a highlighted path across the grid."
+                loading="lazy"
+                width="1024"
+                height="1024"
+              />
+            </div>
+            <figcaption>Gameplay centers on a clean board, visible score feedback, and strong color-coded memory cues.</figcaption>
+          </figure>
+          <figure data-elevation="1">
+            <div class="project-media-frame">
+              <img
+                src="../images/apps/memory-rush-leaderboard.png"
+                alt="Memory Rush leaderboard screen listing top player scores."
+                loading="lazy"
+                width="1024"
+                height="1024"
+              />
+            </div>
+            <figcaption>Leaderboard ambition is part of the retention model, especially once players master the early boards.</figcaption>
+          </figure>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="contain">
+        <p>© <span id="year"></span> Sedem Quame Amekpewu · Memory Rush</p>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
