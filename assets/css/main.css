@@ -705,6 +705,34 @@ body::-webkit-scrollbar-thumb {
   display: block;
 }
 
+.project-media-frame.project-video-frame {
+  padding: 0;
+  overflow: hidden;
+}
+
+.project-media-frame video {
+  width: 100%;
+  height: auto;
+  max-height: 620px;
+  display: block;
+  object-fit: cover;
+}
+
+.project-media-frame.website-preview-frame {
+  padding: 0;
+  overflow: hidden;
+  align-items: stretch;
+  justify-content: stretch;
+}
+
+.project-media-frame.website-preview-frame iframe {
+  width: 100%;
+  height: clamp(420px, 65vh, 620px);
+  border: 0;
+  display: block;
+  background: #fff;
+}
+
 .project-hero-media figcaption,
 .project-gallery figcaption {
   margin-top: 12px;
