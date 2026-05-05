@@ -537,6 +537,106 @@ body::-webkit-scrollbar-thumb {
   object-position: center;
 }
 
+.platform-card .project-card-media--bleed {
+  padding: 0;
+  background: #0b1326;
+}
+
+.platform-card .project-card-media--product img {
+  object-position: top center;
+}
+
+.platform-card .project-card-cover {
+  position: relative;
+  align-items: flex-start;
+  justify-content: flex-end;
+  padding: 24px;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.project-card-cover::after {
+  content: "";
+  position: absolute;
+  inset: 18px;
+  border-radius: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  opacity: 0.55;
+  pointer-events: none;
+}
+
+.project-card-cover-copy {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  gap: 10px;
+  max-width: 100%;
+}
+
+.project-card-cover-kicker {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  padding: 7px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  background: rgba(15, 23, 42, 0.18);
+  color: rgba(248, 250, 252, 0.92);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.project-card-cover-copy strong {
+  color: #f8fafc;
+  font-size: 1.45rem;
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+}
+
+.project-card-cover-copy p {
+  margin: 0;
+  color: rgba(226, 232, 240, 0.9);
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+
+.project-card-cover--newredo {
+  background:
+    radial-gradient(circle at top right, rgba(234, 179, 8, 0.45), transparent 42%),
+    linear-gradient(160deg, rgba(11, 24, 65, 0.94), rgba(22, 78, 99, 0.88));
+}
+
+.project-card-cover--ai-platform {
+  background:
+    radial-gradient(circle at top right, rgba(34, 197, 94, 0.28), transparent 45%),
+    linear-gradient(155deg, rgba(15, 23, 42, 0.96), rgba(55, 65, 81, 0.9));
+}
+
+.project-card-cover--fido {
+  background:
+    radial-gradient(circle at top right, rgba(251, 191, 36, 0.42), transparent 44%),
+    linear-gradient(155deg, rgba(120, 53, 15, 0.95), rgba(30, 41, 59, 0.92));
+}
+
+.project-card-cover--renmo {
+  background:
+    radial-gradient(circle at top right, rgba(56, 189, 248, 0.34), transparent 44%),
+    linear-gradient(155deg, rgba(15, 23, 42, 0.96), rgba(37, 99, 235, 0.78));
+}
+
+.project-card-cover--newsfoldr {
+  background:
+    radial-gradient(circle at top right, rgba(147, 51, 234, 0.3), transparent 44%),
+    linear-gradient(155deg, rgba(17, 24, 39, 0.96), rgba(29, 78, 216, 0.8));
+}
+
+.project-card-cover--bet-tipster {
+  background:
+    radial-gradient(circle at top right, rgba(16, 185, 129, 0.28), transparent 42%),
+    linear-gradient(155deg, rgba(22, 101, 52, 0.95), rgba(15, 23, 42, 0.92));
+}
+
 .project-links {
   display: flex;
   flex-wrap: wrap;
