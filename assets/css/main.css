@@ -591,6 +591,10 @@ body::-webkit-scrollbar-thumb {
   object-position: top center;
 }
 
+.platform-card .project-card-media--fido-product img {
+  object-position: left top;
+}
+
 .platform-card .project-card-cover {
   position: relative;
   align-items: flex-start;
