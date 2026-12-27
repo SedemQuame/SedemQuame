@@ -52,7 +52,8 @@ function setProjects(show) {
   toggle.querySelector('span').textContent = show ? 'Show fewer projects' : 'View all projects';
   document.querySelector('#projects-title').textContent = show ? 'All projects' : 'Selected projects';
 }
-setProjects(location.hash === '#other-projects');
+const showAll = location.hash === '#projects' && new URLSearchParams(location.search).get('projects') === 'all';
+setProjects(showAll || location.hash === '#other-projects');
 toggle.addEventListener('click', () => {
   setProjects(more.hidden);
   document.querySelector('#projects').scrollIntoView({block: 'start'});
