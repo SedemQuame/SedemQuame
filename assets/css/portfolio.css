@@ -98,14 +98,10 @@ h2 { font-size: clamp(48px, 4.2vw, 62px); line-height: 1.04; letter-spacing: -.0
 .cover { aspect-ratio: 1.56; overflow: hidden; position: relative; border-radius: 12px; }
 .cover > * { transition: transform .45s cubic-bezier(.2,.7,.2,1); }
 /* The project covers use screenshots from each product. */
-.cups { background: linear-gradient(130deg, #ddc9fe, #ad8ce4); }
-.cups img {
-  position: absolute; top: 9%; left: 9%; width: 41%; border-radius: 9% / 3%; transform: rotate(-7deg);
-  box-shadow: 0 0 0 3px #171320, 0 0 0 4px #55515e, 6px 14px 24px #240b4a50;
-}
-.cups img + img { top: 18%; left: 57%; width: 38%; border-radius: 9% / 4%; }
-.maaze { background: linear-gradient(120deg, #b9d2f0, #8baad0); }
-.maaze img { height: 100%; object-fit: cover; object-position: 50% 79%; }
+.cups { display: flex; background: #e3f5fc; }
+.cups img { width: 50%; height: 100%; object-fit: cover; }
+.maaze { background: #6999b1; }
+.maaze img { height: 100%; object-fit: cover; object-position: 50% 50%; }
 .exploring { background: #d4d5d3; }
 .exploring img { position: absolute; width: 149%; max-width: none; left: -24.5%; top: -18%; }
 .memory { background: #efeed4; }
@@ -117,7 +113,7 @@ h2 { font-size: clamp(48px, 4.2vw, 62px); line-height: 1.04; letter-spacing: -.0
   background: white; box-shadow: 0 12px 32px #80153740;
 }
 .browser-shot::before { content: ''; display: block; height: 16px; background: radial-gradient(circle at 10px, #ec807c 2px, transparent 2.5px), radial-gradient(circle at 18px,#f1bf59 2px,transparent 2.5px), radial-gradient(circle at 26px,#81bf7f 2px,transparent 2.5px); }
-.project:hover .cups img { transform: translateY(-3%) rotate(-5deg); }
+.project:hover .cups img { transform: scale(1.025); }
 .project:hover .browser-shot { transform: translate(-2%, -2%); }
 .project:hover :is(.maaze, .memory, .exploring) img { transform: scale(1.045); }
 h3, .jobs summary, .statement, strong { font-weight: 550; letter-spacing: -.035em; line-height: 1.34; }

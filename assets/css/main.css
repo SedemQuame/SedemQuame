@@ -180,6 +180,8 @@ main > div:first-child { border: 0; padding-top: 0; }
   display: block;
 }
 .project-gallery img[height="1600"] { height: clamp(26rem, 45vw, 36rem); }
+.store-hero { width: min(100%, 24.75rem); justify-self: center; }
+.project-gallery.phone-screens figure { width: min(100%, 19.625rem); justify-self: center; }
 figcaption { margin-top: 0.8rem; font-size: 0.89rem; line-height: 1.5; }
 .site-footer .contain { border-top: 1px solid var(--rule); font-size: 0.85rem; }
 
