@@ -1,856 +1,247 @@
-<!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Sedem Quame Amekpewu · Software Engineer · Backend & Distributed Systems</title>
-    <meta
-      name="description"
-      content="Portfolio for Sedem Quame Amekpewu, a full-stack software developer focused on backend and distributed systems across AI, fintech, and interactive platforms."
-    />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="assets/css/main.css" />
-    <link rel="icon" href="images/portraits/sedem_professional_pixar_picture.jpeg" type="image/jpeg" />
-  </head>
-  <body>
-    <a class="skip-link" href="#main">Skip to main content</a>
+<!doctype html>
+<html lang="en" id="top">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sedem Quame Amekpewu — Software Engineer</title>
+  <meta name="description" content="Software engineer in Accra, Ghana. I build SaaS applications and distributed systems, and I’m seeking funded research opportunities in AI and machine learning.">
+  <meta name="theme-color" content="#faf9f6">
+  <meta property="og:title" content="Sedem Quame Amekpewu — Software Engineer">
+  <meta property="og:description" content="Selected work in AI, distributed systems and mobile apps, plus research interests and writing.">
+  <meta property="og:image" content="https://sedemquame.github.io/SedemQuame/images/portraits/sedem-quame.webp">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <script>
+    try {
+      if (localStorage.getItem('sedem-theme') === 'dark') document.documentElement.dataset.theme = 'dark';
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="assets/css/fonts.css">
+  <link rel="stylesheet" href="assets/css/portfolio.css">
+  <script src="assets/js/portfolio.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></symbol>
+    <symbol id="moon" viewBox="0 0 24 24"><path d="M21 13.4A9.25 9.25 0 1 1 10.6 3 7.5 7.5 0 0 0 21 13.4Z"/></symbol>
+    <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5m13 13L20 20M4 20l1.5-1.5m13-13L20 4"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 8 6a1.8 1.8 0 0 0 2 0l8-6"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M19.5 10c0 5-7.5 12-7.5 12S4.5 15 4.5 10a7.5 7.5 0 1 1 15 0Z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+    <symbol id="linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M20.5 2h-17A1.5 1.5 0 0 0 2 3.5v17A1.5 1.5 0 0 0 3.5 22h17a1.5 1.5 0 0 0 1.5-1.5v-17A1.5 1.5 0 0 0 20.5 2ZM8 19H5V9.5h3ZM6.5 8.2a1.75 1.75 0 1 1 0-3.5 1.75 1.75 0 0 1 0 3.5ZM19 19h-3v-4.6c0-1.1 0-2.5-1.55-2.5-1.56 0-1.8 1.2-1.8 2.43V19h-3V9.5h2.88v1.3h.04a3.13 3.13 0 0 1 2.82-1.55c3 0 3.61 1.98 3.61 4.55Z"/></symbol>
+    <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .9A11.25 11.25 0 0 0 8.44 22.82c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.64-1.25-1.64-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 1.71 2.63 1.21 3.27.92.1-.73.39-1.22.71-1.5-2.5-.29-5.13-1.25-5.13-5.56 0-1.23.44-2.23 1.16-3.02-.11-.28-.5-1.43.11-2.98 0 0 .95-.31 3.1 1.15a10.7 10.7 0 0 1 5.65 0c2.15-1.46 3.09-1.15 3.09-1.15.62 1.55.23 2.7.12 2.98.72.79 1.16 1.79 1.16 3.02 0 4.32-2.64 5.27-5.15 5.55.4.35.76 1.04.76 2.1v3.09c0 .3.2.65.78.54A11.25 11.25 0 0 0 12 .9Z"/></symbol>
+    <symbol id="x-social" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M18.9 2H22l-7.1 8.1L23 22h-6.4l-5.05-7.37L5.1 22H2l8.15-9.31L2.4 2h6.55l4.67 6.78L18.9 2Zm-1.2 18h1.75L8 3.85H6.12L17.7 20Z"/></symbol>
+    <symbol id="paper" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6Z"/><path d="M14 2v6h6M8 12h8m-8 4h5"/></symbol>
+  </svg>
 
-    <header class="site-header" data-elevation="2">
-      <div class="header-inner contain">
-        <a class="brand" href="#hero" aria-label="Sedem home">
-          <span class="brand-mark">
-            <img src="images/portraits/sedem_professional_pixar_picture.jpeg" alt="Sedem portrait icon" />
-          </span>
-          <div class="brand-text">
-            <span class="brand-name">Sedem Quame Amekpewu</span>
-            <span class="brand-role">Software Engineer · Backend & Distributed Systems</span>
-          </div>
+  <header class="masthead">
+    <div class="wrap navbar">
+      <a class="logo" href="#top" aria-label="Sedem Quame Amekpewu, home">SQA<span>.</span></a>
+      <div class="controls">
+        <button id="theme" class="icon-button" hidden aria-label="Switch to dark mode">
+          <svg class="icon light-only" aria-hidden="true"><use href="#moon"/></svg>
+          <svg class="icon dark-only" aria-hidden="true"><use href="#sun"/></svg>
+        </button>
+        <a class="download" download="Sedem-Quame-Amekpewu-Resume.pdf" target="_blank" rel="noopener" href="assets/docs/Sedem-Quame-Amekpewu-Resume.pdf">
+          Download CV <svg class="icon" aria-hidden="true"><use href="#download"/></svg>
         </a>
-
-        <nav id="siteNav" class="site-nav" aria-label="Primary">
-          <a href="#about">About</a>
-          <a href="#role-fit">Role Fit</a>
-          <a href="#experience">Experience</a>
-          <a href="#projects">Projects</a>
-          <a href="#writing">Writing</a>
-          <a href="#certifications">Certifications</a>
-          <a href="#contact">Contact</a>
-        </nav>
-
-        <div class="header-cta">
-          <a class="btn btn-ghost" href="assets/docs/Sedem-Quame-Amekpewu-Resume.pdf" download>
-            Download CV
-          </a>
-          <a class="btn btn-primary" href="mailto:sedem.amekpewu.3@gmail.com">Book a call</a>
-        </div>
+        <button id="menu" class="icon-button" hidden aria-label="Open navigation" aria-controls="navigation" aria-expanded="false"><span></span><span></span></button>
       </div>
-    </header>
+      <nav id="navigation" aria-label="Main">
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#research">Research</a>
+        <a href="#writing">Writing</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
 
-    <main id="main">
-      <section id="hero" class="panel panel-hero contain">
-        <div class="hero-content">
-          <p class="eyebrow">Accra · Remote · Software Engineer · Backend & Distributed Systems</p>
-          <h1>
-            I build backend-heavy distributed systems and full-stack products that hold up in production.
-          </h1>
-          <p class="lede">
-            If you're hiring for a senior software engineer who can own architecture, delivery, and reliability, this is
-            the work I do best. Over 5+ years I have shipped AI, fintech, and interactive platforms across backend
-            services, distributed workflows, mobile integrations, and the product surfaces that sit on top of them.
-          </p>
-          <div class="hero-metrics">
-            <article>
-              <span class="metric">20k+ users</span>
-              <p>Reached across Android and iOS through the Love Exploring product at NewRedo.</p>
-            </article>
-            <article>
-              <span class="metric">99.9% uptime</span>
-              <p>Across SMS, USSD, and payment-critical workflows in fintech production systems.</p>
-            </article>
-            <article>
-              <span class="metric">200+ engineers</span>
-              <p>Supported by observability and developer enablement work rolled out at Morgan Stanley / Turntabl.</p>
-            </article>
-            <article>
-              <span class="metric">5 engineers</span>
-              <p>Led while driving quality gates, code reviews, and delivery rigor in AI infrastructure work at Turing.</p>
-            </article>
-          </div>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="#role-fit">See Role Fit</a>
-            <a class="btn btn-ghost" href="#experience">View experience</a>
+  <main id="main">
+    <section class="intro" id="hero" aria-labelledby="name">
+      <div class="wrap hero-grid">
+        <div class="bio" id="about">
+          <p class="eyebrow">Software Engineer</p>
+          <h1 id="name">Sedem Quame<br>Amekpewu<span>.</span></h1>
+          <p class="lead">I work on distributed systems and AI infrastructure. I’m currently building several SaaS applications and seeking <a href="#research">funded research opportunities</a>.</p>
+          <div class="actions">
+            <a class="button" href="#projects">View my work <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
+            <div class="socials">
+              <a class="icon-button" href="https://github.com/SedemQuame" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><svg class="icon" aria-hidden="true"><use href="#github"/></svg></a>
+              <a class="icon-button" href="https://www.linkedin.com/in/sedemquame/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"><svg class="icon" aria-hidden="true"><use href="#linkedin"/></svg></a>
+              <a class="icon-button" href="https://x.com/SedemQuame" target="_blank" rel="noopener noreferrer" aria-label="X, @SedemQuame" title="X (Twitter)"><svg class="icon" aria-hidden="true"><use href="#x-social"/></svg></a>
+              <a class="icon-button" href="mailto:sedem.amekpewu.3@gmail.com" aria-label="Email Sedem" title="Email Sedem"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg></a>
+            </div>
           </div>
         </div>
-        <div class="hero-visual">
-          <figure class="hero-portrait" data-elevation="3">
-            <picture>
-              <source media="(min-width: 960px)" srcset="images/portraits/sedem-3d-1.jpg" />
-              <img src="images/portraits/sedem-3d-2.jpg" alt="Sedem Quame Amekpewu in a tuxedo" />
-            </picture>
-            <figcaption>
-              <span class="tiny-label">Hybrid · Accra & Remote</span>
-              <strong>Strongest fit for senior software engineering roles in backend and distributed systems.</strong>
-            </figcaption>
-          </figure>
-        </div>
-      </section>
-
-      <section id="about" class="panel contain grid-two">
-        <div>
-          <p class="eyebrow">About</p>
-          <h2>Backend-first software developer operating with senior-level ownership.</h2>
-          <p>
-            I build full-stack products, but most of my leverage comes from backend architecture, distributed systems, and
-            platform reliability. Across teams like Turing, Fido, Renmo, NewRedo, Sparkhouse, and Morgan Stanley/Turntabl,
-            I have worked on APIs, event-driven workflows, admin systems, mobile and web clients, and interactive game or
-            AR experiences where resilient infrastructure matters as much as the UI. The consistent theme is ownership:
-            designing systems, shipping them under constraints, and making them stable enough for real users and internal
-            teams.
-          </p>
-          <ul class="list-check">
-            <li>LLM pipelines: RLHF, SFT, RAG, and MCP-driven action orchestration.</li>
-            <li>Fintech reliability: SMS/USSD automation, CRM integrations, and escrow security controls.</li>
-            <li>Distributed systems: backend APIs, messaging flows, observability, and fault-tolerant operations.</li>
-            <li>Interactive platforms: full-stack game flows, Unity AR integrations, Flutter apps, and admin tooling.</li>
-          </ul>
-        </div>
-        <div class="card" data-elevation="2">
-          <h3>Core capabilities</h3>
-          <div class="chip-grid">
-            <span class="chip">Python</span>
-            <span class="chip">Go</span>
-            <span class="chip">Java</span>
-            <span class="chip">FastAPI</span>
-            <span class="chip">Node.js</span>
-            <span class="chip">React</span>
-            <span class="chip">Flutter</span>
-            <span class="chip">Unity</span>
-            <span class="chip">AWS</span>
-            <span class="chip">Docker</span>
-            <span class="chip">Kubernetes</span>
-            <span class="chip">PostgreSQL</span>
-            <span class="chip">MongoDB</span>
-            <span class="chip">Grafana</span>
-            <span class="chip">OpenAI API</span>
-          </div>
-          <div class="education-callout">
-            <p class="tiny-label">Education</p>
-            <p>BS Computer Engineering · University of Ghana (2020)</p>
-            <p class="tiny-label">Certifications</p>
-            <p>Software Architecture · AWS Developer Associate</p>
-          </div>
-          <div class="community-callout">
-            <p class="tiny-label">Community</p>
-            <p>
-              I write public build logs on Medium about AI automation, derivatives tooling, and distributed systems, and
-              host informal office hours with engineers exploring similar stacks.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section id="role-fit" class="panel panel-surface">
-        <div class="contain">
-          <div class="section-heading">
-            <div>
-              <p class="eyebrow">Role Fit</p>
-              <h2>What makes this a strong senior software engineering profile.</h2>
-              <p>
-                The strongest path to a senior software engineering role here is not adding more tools. It is making
-                architecture ownership, scope, influence, and measurable outcomes impossible to miss.
-              </p>
-            </div>
-          </div>
-          <div class="card-grid">
-            <article class="card" data-elevation="1">
-              <p class="tiny-label">Architecture ownership</p>
-              <p>
-                I work above the ticket level: API design, service boundaries, failure handling, release paths, and
-                cross-system integration are recurring parts of the job, not side tasks.
-              </p>
-            </article>
-            <article class="card" data-elevation="1">
-              <p class="tiny-label">Scale and reliability</p>
-              <p>
-                My work has touched 20k+ mobile users, 99.9% uptime fintech workflows, and internal platforms serving
-                200+ engineers where operational correctness matters.
-              </p>
-            </article>
-            <article class="card" data-elevation="1">
-              <p class="tiny-label">Leadership and execution</p>
-              <p>
-                I have led 5 engineers, enforced quality gates, written release and rollout playbooks, and kept delivery
-                moving across product, design, operations, and engineering teams.
-              </p>
-            </article>
-            <article class="card" data-elevation="1">
-              <p class="tiny-label">Business judgment</p>
-              <p>
-                The outcomes are concrete: 30% faster throughput, 40% better reporting, market launches, revenue and
-                partner workflows, and reliable production behavior across customer-facing systems.
-              </p>
-            </article>
-          </div>
-          <p class="callout">
-            The strongest senior-role narrative on this site is backend and distributed systems ownership, with enough
-            full-stack range to ship the product surface when needed.
-          </p>
-        </div>
-      </section>
-
-      <section id="experience" class="panel panel-surface">
-        <div class="contain">
-          <div class="section-heading">
-            <div>
-              <p class="eyebrow">Experience</p>
-              <h2>Experience that maps cleanly to senior software engineering.</h2>
-              <p>
-                The common thread in the roles below is ownership: architecture decisions, delivery under constraints,
-                system reliability, and measurable product or business outcomes.
-              </p>
-            </div>
-            <a class="btn btn-ghost" href="assets/docs/Sedem-Quame-Amekpewu-Resume.pdf" download>
-              Full resume
-            </a>
-          </div>
-          <div class="timeline">
-            <article>
-              <div class="timeline-date">Apr 2026 – Present</div>
-              <div>
-                <h3>NewRedo · Full-time Full-stack Software Developer</h3>
-                <p>
-                  Full-time on Love Exploring, building location-based visitor experiences across native Android and
-                  iOS apps, Unity AR, and the Laravel content platform.
-                </p>
-                <ul>
-                  <li>
-                    Built guided trail gameplay on Android and iOS with ordered, proximity-locked waypoints,
-                    GPS-quality checks, progress recovery, and directions to the next stop.
-                  </li>
-                  <li>
-                    Connected AR characters and video to trail waypoints across the content editor, API, and mobile
-                    apps, including iPhone video uploads and automatic return to the trail after playback.
-                  </li>
-                  <li>
-                    Added Sentry monitoring across native apps and Unity, tracing AR loading, ground detection,
-                    placement, and app-to-Unity handoffs to make failures easier to diagnose.
-                  </li>
-                  <li>
-                    Improved AR restart and navigation, character placement, and mobile lifecycle handling;
-                    updated Android compatibility and iOS build configuration for release readiness.
-                  </li>
-                </ul>
-              </div>
-            </article>
-            <article>
-              <div class="timeline-date">Contract · Active maintenance</div>
-              <div>
-                <h3>Sparkhouse / SuperCash · Contract Full-stack Software Developer</h3>
-                <p>
-                  Own active maintenance across a distributed gaming platform spanning the customer web app, backend API,
-                  admin cPanel, and USSD flows, with the main emphasis on backend services, distributed commercial
-                  workflows, wallet operations, and game-supporting platform logic.
-                </p>
-                <ul>
-                  <li>
-                    Owned and maintained referral, CPA qualification, payout automation, revenue-share, QR referral, SMS
-                    credit, and editable referral messaging flows across backend and partner-facing systems.
-                  </li>
-                  <li>
-                    Strengthened distributed finance and operations workflows through tighter cPanel role controls, partner
-                    and presenter restrictions, export support, KPI updates, and deposit payment-type fixes.
-                  </li>
-                  <li>
-                    Hardened wallet, SparkCoins, reward redemption, OTP, payment routing, and backend/USSD reliability
-                    with safer config handling and crash protection during infrastructure failures.
-                  </li>
-                </ul>
-              </div>
-            </article>
-            <article>
-              <div class="timeline-date">Jun 2024 – Oct 2025</div>
-              <div>
-                <h3>Turing · AI Engineer</h3>
-                <p>
-                  Built and delivered backend-heavy AI infrastructure for clients like Mistral and Apple, including
-                  RLHF/SFT/RAG pipelines, synthetic data generation, and MCP-backed API integration for safe multi-tenant
-                  agent workflows.
-                </p>
-                <ul>
-                  <li>Cloned Slack, Amazon, Jira, and PayPal endpoints using FastAPI for realistic inference sandboxes.</li>
-                  <li>Improved data engineering throughput by 30% with Python + SQL automations.</li>
-                  <li>Led a team of 5 engineers with rigorous code reviews and quality gates.</li>
-                </ul>
-              </div>
-            </article>
-            <article>
-              <div class="timeline-date">Jan 2023 – Jan 2025</div>
-              <div>
-                <h3>Fido · Software Engineer</h3>
-                <p>
-                  Delivered core fintech infrastructure for Ghana and Uganda, automating SMS/USSD workflows, standing up
-                  localized marketing stacks, and building internal tooling that unlocked 99.9% uptime across customer
-                  touchpoints.
-                </p>
-                <ul>
-                  <li>Implemented CRM integrations that improved reporting accuracy by 40%.</li>
-                  <li>Owned Ghana and Uganda web experience delivery plus the supporting DevOps pipelines.</li>
-                  <li>Built automation that empowered sales, marketing, and finance teams without engineering handoffs.</li>
-                </ul>
-              </div>
-            </article>
-            <article>
-              <div class="timeline-date">Sep 2023 – May 2024</div>
-              <div>
-                <h3>Bet Tipster · Founder & Lead Engineer</h3>
-                <p>
-                  Architected a secure microservices-based trading signals platform with JWT auth, escrow controls, and
-                  automated testing spanning web and mobile clients.
-                </p>
-                <ul>
-                  <li>Achieved 98% uptime through resilient messaging patterns and auto-scaling.</li>
-                  <li>Ran comprehensive unit, integration, and load tests before each release.</li>
-                  <li>Owned AWS + Heroku infrastructure plus database design.</li>
-                </ul>
-              </div>
-            </article>
-            <article>
-              <div class="timeline-date">Sep 2020 – Jan 2023</div>
-              <div>
-                <h3>Morgan Stanley / Turntabl · DevOps & Software Engineer</h3>
-                <p>
-                  Directed modernization of legacy services, implemented CI/CD hygiene automation, and rolled out
-                  observability dashboards for 200+ developers supporting critical trading systems.
-                </p>
-                <ul>
-                  <li>Reduced debugging time by 50% via automated error classification tools.</li>
-                  <li>Improved code quality by 30% with Bitbucket guardrails.</li>
-                  <li>Refactored monolith components into maintainable services.</li>
-                </ul>
-              </div>
-            </article>
-            <article>
-              <div class="timeline-date">2019 – 2022</div>
-              <div>
-                <h3>Selected Contract Work</h3>
-                <p>Renmo (Full-stack), Developers in Vogue (Web Tech Tutor), Maaze (Game Developer).</p>
-                <ul>
-                  <li>Built accessible React apps for rent-to-own services serving 10k+ users.</li>
-                  <li>Taught 50+ women web dev and Python, boosting job placement by 70%.</li>
-                  <li>Shipped Maaze, a Unity-based puzzle shooter with procedural levels.</li>
-                </ul>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section id="projects" class="panel contain">
-        <p class="eyebrow">Business & Consulting</p>
-        <h2>Selected systems that demonstrate senior-level ownership.</h2>
-        <p class="lede">
-          These are the engagements that most clearly show backend architecture, distributed systems reliability,
-          cross-functional delivery, and enough full-stack range to ship the user-facing layer too.
-        </p>
-        <div class="card-grid platform-grid">
-          <article class="project-card platform-card" data-elevation="2">
-            <figure class="project-card-media project-card-media--bleed project-card-media--product project-card-media--fido-product">
-              <img
-                src="images/apps/newredo-love-exploring-official.jpg"
-                alt="Love Exploring application screenshot showing a dinosaur AR experience centered in a mobile screen."
-                loading="lazy"
-                width="3452"
-                height="2000"
-              />
-            </figure>
-            <div>
-              <p class="tiny-label">Visitor Engagement · Full-time</p>
-              <h3><a href="projects/newredo-love-exploring.html">NewRedo / Love Exploring</a></h3>
-              <p>
-                Guided trail gameplay, AR character experiences, cross-platform video, and error monitoring across
-                native Android and iOS apps, Unity, and a Laravel content platform.
-              </p>
-            </div>
-            <ul class="tag-list">
-              <li>Unity AR</li>
-              <li>Swift / Kotlin</li>
-              <li>Laravel / Sentry</li>
-              <li>iOS / Android</li>
-            </ul>
-            <div class="project-links">
-              <a class="btn btn-primary" href="projects/newredo-love-exploring.html">View details</a>
-              <a class="btn btn-ghost" href="https://loveexploring.app/" target="_blank" rel="noopener"
-                >Visit loveexploring.app</a
-              >
-            </div>
-          </article>
-
-          <article class="project-card platform-card" data-elevation="2">
-            <figure class="project-card-media project-card-media--bleed project-card-media--product">
-              <img
-                src="images/apps/supercashgames-card.jpg"
-                alt="SuperCashGames homepage showing a jackpot banner, wallet balances, and instant game cards."
-                loading="lazy"
-                width="3456"
-                height="2000"
-              />
-            </figure>
-            <div>
-              <p class="tiny-label">Gaming Platform · Active maintenance</p>
-              <h3><a href="projects/sparkhouse-platform.html">Sparkhouse Gaming Platform</a></h3>
-              <p>
-                Contract full-stack maintenance for a distributed gaming platform, with the heaviest work in backend
-                services, wallet flows, referral automation, and operations tooling.
-              </p>
-            </div>
-            <ul class="tag-list">
-              <li>Gaming</li>
-              <li>Backend APIs</li>
-              <li>Distributed systems</li>
-            </ul>
-            <div class="project-links">
-              <a class="btn btn-primary" href="projects/sparkhouse-platform.html">View details</a>
-              <a class="btn btn-ghost" href="https://supercashgames.com/" target="_blank" rel="noopener"
-                >Visit supercashgames.com</a
-              >
-            </div>
-          </article>
-
-          <article class="project-card platform-card" data-elevation="2">
-            <figure class="project-card-media project-card-cover project-card-cover--ai-platform">
-              <div class="project-card-cover-copy">
-                <span class="project-card-cover-kicker">RLHF · RAG · MCP</span>
-                <strong>Enterprise AI delivery with guarded runtime orchestration.</strong>
-                <p>Model workflows, action routing, and partner-safe platform controls.</p>
-              </div>
-            </figure>
-            <div>
-              <p class="tiny-label">AI Platforms · 2025</p>
-              <h3>
-                <a href="projects/autonomous-ai-ops.html">Autonomous AI Delivery Platform</a>
-              </h3>
-              <p>
-                RLHF/RAG workflows, MCP routing, and sandboxed partner APIs that power safe enterprise AI adoption.
-              </p>
-            </div>
-            <ul class="tag-list">
-              <li>LLM Ops</li>
-              <li>FastAPI</li>
-              <li>Distributed APIs</li>
-            </ul>
-            <div class="project-links">
-              <a class="btn btn-ghost" href="#contact">Discuss build</a>
-            </div>
-          </article>
-
-          <article class="project-card platform-card" data-elevation="2">
-            <figure class="project-card-media project-card-media--bleed project-card-media--product">
-              <img
-                src="images/apps/fido-product-official.jpg"
-                alt="Fido product homepage highlighting credit, savings, and bill workflows for Ghana users."
-                loading="lazy"
-                width="3456"
-                height="1988"
-              />
-            </figure>
-            <div>
-              <p class="tiny-label">FinTech · 2024</p>
-              <h3><a href="projects/fido-experience.html">Fido Growth Platform</a></h3>
-              <p>
-                Unified SMS, USSD, and CRM tooling for Ghana & Uganda launches with shared infrastructure and design
-                system.
-              </p>
-            </div>
-            <ul class="tag-list">
-              <li>FinTech</li>
-              <li>AWS</li>
-              <li>Distributed systems</li>
-            </ul>
-            <div class="project-links">
-              <a class="btn btn-ghost" href="https://gh.fido.money" target="_blank" rel="noopener">Ghana site</a>
-              <a class="btn btn-ghost" href="https://ug.fido.money" target="_blank" rel="noopener">Uganda site</a>
-            </div>
-          </article>
-
-          <article class="project-card platform-card" data-elevation="2">
-            <figure class="project-card-media project-card-cover project-card-cover--renmo">
-              <div class="project-card-cover-copy">
-                <span class="project-card-cover-kicker">React · FinTech UX</span>
-                <strong>Accessible rent workflows for monthly payment plans.</strong>
-                <p>Consumer web journeys with compliance, financing, and conversion in balance.</p>
-              </div>
-            </figure>
-            <div>
-              <p class="tiny-label">Housing · 2022</p>
-              <h3><a href="projects/renmo-experience.html">Renmo Rent Experience</a></h3>
-              <p>
-                Rent-to-own web experience that helps African renters split payments monthly while keeping compliance and
-                accessibility in check.
-              </p>
-            </div>
-            <ul class="tag-list">
-              <li>React</li>
-              <li>Accessibility</li>
-              <li>FinTech</li>
-            </ul>
-            <div class="project-links">
-              <a class="btn btn-ghost" href="https://www.renmo.homes/" target="_blank" rel="noopener"
-                >Visit renmo.homes</a
-              >
-            </div>
-          </article>
-
-        </div>
-      </section>
-
-      <section class="panel contain">
-        <p class="eyebrow">Personal Platforms</p>
-        <h2>I own these end-to-end distributed products.</h2>
-        <p class="lede">
-          From media platforms and trading systems to consumer games, I handle the full stack myself: product direction,
-          backend services, gameplay systems, release operations, and the user experience layer that ties it all together.
-        </p>
-        <div class="card-grid platform-grid">
-          <article class="project-card platform-card" data-elevation="2">
-            <figure class="project-card-media">
-              <img
-                src="images/apps/maaze-card.png"
-                alt="Top-down screenshot from Maaze showing a maze corridor, a player tank, and a glowing objective."
-                loading="lazy"
-                width="1280"
-                height="1280"
-              />
-            </figure>
-            <div>
-              <p class="tiny-label">Action Puzzle · 2021</p>
-              <h3><a href="projects/maaze-game.html">Maaze</a></h3>
-              <p>
-                Top-down survival maze shooter that blends navigation, timed pressure, and arcade combat across 48+
-                handcrafted levels.
-              </p>
-            </div>
-            <ul class="tag-list">
-              <li>Unity</li>
-              <li>Enemy AI</li>
-              <li>iOS</li>
-            </ul>
-            <div class="project-links">
-              <a class="btn btn-primary" href="projects/maaze-game.html">View details</a>
-              <a
-                class="btn btn-ghost"
-                href="https://apps.apple.com/co/app/maaze/id6760210886"
-                target="_blank"
-                rel="noopener"
-                >App Store</a
-              >
-              <a
-                class="btn btn-ghost"
-                href="https://play.google.com/store/apps/details?id=com.legendarypixels.maaze&hl=en"
-                target="_blank"
-                rel="noopener"
-                >Play Store</a
-              >
-            </div>
-          </article>
-
-          <article class="project-card platform-card" data-elevation="2">
-            <figure class="project-card-media">
-              <img
-                src="images/apps/cups-and-giggles-card.png"
-                alt="Cups and Giggles game mode artwork shown in a square app showcase image."
-                loading="lazy"
-                width="508"
-                height="508"
-              />
-            </figure>
-            <div>
-              <p class="tiny-label">Party Game · 2026</p>
-              <h3><a href="projects/cups-and-giggles.html">Cups and Giggles</a></h3>
-              <p>
-                Social guessing game with themed decks, shared party rooms, and live multiplayer flows backed by a
-                realtime service architecture.
-              </p>
-            </div>
-            <ul class="tag-list">
-              <li>Flutter</li>
-              <li>Go Realtime</li>
-              <li>Trivia Modes</li>
-            </ul>
-            <div class="project-links">
-              <a class="btn btn-primary" href="projects/cups-and-giggles.html">View details</a>
-              <a
-                class="btn btn-ghost"
-                href="https://cups-and-giggles-website-production.up.railway.app"
-                target="_blank"
-                rel="noopener"
-                >Visit live site</a
-              >
-            </div>
-          </article>
-
-          <article class="project-card platform-card" data-elevation="2">
-            <figure class="project-card-media">
-              <img
-                src="images/apps/memory-rush-gameplay.png"
-                alt="Memory Rush gameplay screen showing a memorized path of glowing tiles."
-                loading="lazy"
-                width="1024"
-                height="1024"
-              />
-            </figure>
-            <div>
-              <p class="tiny-label">Puzzle Game · 2026</p>
-              <h3><a href="projects/memory-rush.html">Memory Rush</a></h3>
-              <p>
-                Swipe-based memory puzzle where players study a path, retrace it from memory, and build combo-heavy runs
-                as the grid expands.
-              </p>
-            </div>
-            <ul class="tag-list">
-              <li>Unity</li>
-              <li>Progressive Difficulty</li>
-              <li>Leaderboards</li>
-            </ul>
-            <div class="project-links">
-              <a class="btn btn-primary" href="projects/memory-rush.html">View details</a>
-              <a
-                class="btn btn-ghost"
-                href="https://apps.apple.com/co/app/memoryrushgame/id6760210103"
-                target="_blank"
-                rel="noopener"
-                >App Store</a
-              >
-            </div>
-          </article>
-
-          <article class="project-card platform-card" data-elevation="2">
-            <figure class="project-card-media project-card-cover project-card-cover--newsfoldr">
-              <div class="project-card-cover-copy">
-                <span class="project-card-cover-kicker">Distributed ETL · LLM</span>
-                <strong>10k+ articles per day with resilient ingestion and caching.</strong>
-                <p>AI-assisted media intelligence built around durable pipelines and retrieval.</p>
-              </div>
-            </figure>
-            <div>
-              <p class="tiny-label">Media · 2024</p>
-              <h3><a href="projects/newsfoldr-ai.html">NewsFoldr Intelligence</a></h3>
-              <p>AI-assisted news aggregation ingesting 10k+ articles per day with resilient scrapers and caching.</p>
-            </div>
-            <ul class="tag-list">
-              <li>Distributed ETL</li>
-              <li>Serverless</li>
-              <li>LLM</li>
-            </ul>
-            <div class="project-links">
-              <a class="btn btn-primary" href="projects/newsfoldr-ai.html">View details</a>
-              <a
-                class="btn btn-ghost"
-                href="https://medium.com/@sedemquame/how-i-built-a-data-pipeline-to-power-newsfoldr-6b9cdd1c5e8a"
-                target="_blank"
-                rel="noopener"
-                >Pipeline write-up</a
-              >
-            </div>
-          </article>
-
-          <article class="project-card platform-card" data-elevation="2">
-            <figure class="project-card-media project-card-cover project-card-cover--bet-tipster">
-              <div class="project-card-cover-copy">
-                <span class="project-card-cover-kicker">Microservices · Security</span>
-                <strong>Trading signals platform with escrow and JWT-secured workflows.</strong>
-                <p>Full-stack ownership across pricing, access control, and product delivery.</p>
-              </div>
-            </figure>
-            <div>
-              <p class="tiny-label">Trading · 2023</p>
-              <h3><a href="projects/bet-tipster-platform.html">Bet Tipster Platform</a></h3>
-              <p>Microservices trading signals product with escrow safeguards, JWT auth, and full test coverage.</p>
-            </div>
-            <ul class="tag-list">
-              <li>Microservices</li>
-              <li>Security</li>
-              <li>React</li>
-            </ul>
-            <div class="project-links">
-              <a class="btn btn-primary" href="projects/bet-tipster-platform.html">View details</a>
-              <a class="btn btn-ghost" href="mailto:sedem.amekpewu.3@gmail.com?subject=Bet%20Tipster%20Platform">Book a demo</a>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section id="writing" class="panel panel-surface">
-        <div class="contain">
-          <div class="section-heading">
-            <div>
-              <p class="eyebrow">Writing</p>
-              <h2>Recent insights on Medium.</h2>
-            </div>
-            <a class="btn btn-ghost" href="https://medium.com/@sedemquame" target="_blank" rel="noopener">
-              All posts
-            </a>
-          </div>
-          <div class="blog-grid">
-            <article>
-              <p class="tiny-label">January 10, 2025</p>
-              <h3>
-                <a
-                  href="https://medium.com/@sedemquame/automated-deriv-options-trader-5aa76dcdc99c"
-                  target="_blank"
-                  rel="noopener"
-                >
-                  Automated Deriv Options Trader
-                </a>
-              </h3>
-              <p>How I designed a high-performance Deriv.com trading bot with risk controls and monetization hooks.</p>
-            </article>
-            <article>
-              <p class="tiny-label">July 24, 2024</p>
-              <h3>
-                <a
-                  href="https://medium.com/@sedemquame/exploring-contract-options-strategies-on-deriv-5a6f6ba1df64"
-                  target="_blank"
-                  rel="noopener"
-                >
-                  Exploring Contract Options Strategies on Deriv
-                </a>
-              </h3>
-              <p>Field notes from simulating derivatives strategies and wiring telemetry into my automation stack.</p>
-            </article>
-            <article>
-              <p class="tiny-label">February 3, 2024</p>
-              <h3>
-                <a
-                  href="https://medium.com/@sedemquame/i-automated-content-generation-for-my-newsletter-with-r-a-g-pipelines-63c93c73b6b9"
-                  target="_blank"
-                  rel="noopener"
-                >
-                  I automated content generation for my newsletter with RAG pipelines
-                </a>
-              </h3>
-              <p>Step-by-step breakdown of the OpenAI + retrieval stack that powers my automated newsletter.</p>
-            </article>
-            <article>
-              <p class="tiny-label">December 22, 2023</p>
-              <h3>
-                <a
-                  href="https://medium.com/@sedemquame/harnessing-the-openai-api-for-automated-personalized-newsletters-c1ee45e401e2"
-                  target="_blank"
-                  rel="noopener"
-                >
-                  Harnessing the OpenAI API for Automated, Personalized Newsletters
-                </a>
-              </h3>
-              <p>Harnessing the OpenAI API for Automated, Personalized Newsletters: Understand how to create newsletters using AI.</p>
-            </article>
-            <article>
-              <p class="tiny-label">December 8, 2023</p>
-              <h3>
-                <a
-                  href="https://medium.com/@sedemquame/profitable-ai-build-and-monetize-your-custom-gpt-models-328147aedf1d"
-                  target="_blank"
-                  rel="noopener"
-                >
-                  Profitable AI: Build and Monetize Your Custom GPT Models
-                </a>
-              </h3>
-              <p>Lessons learned productizing custom GPTs—from UX flows to packaging and revenue experiments.</p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section id="toolkit" class="panel contain">
-        <p class="eyebrow">Toolkit</p>
-        <h2>Technologies I grab most often.</h2>
-        <div class="tool-grid">
-          <div>
-            <p class="tiny-label">Languages</p>
-            <p>Python, Go, Java, C++, JavaScript/TypeScript, C#, SQL, Bash</p>
-          </div>
-          <div>
-            <p class="tiny-label">Frameworks</p>
-            <p>FastAPI, Flask, Spring Boot, Node.js, React, Flutter, Unity, PyTorch</p>
-          </div>
-          <div>
-            <p class="tiny-label">Cloud & DevOps</p>
-            <p>AWS, Docker, Kubernetes, Jenkins, GitHub Actions, Bitbucket Pipelines, Heroku</p>
-          </div>
-          <div>
-            <p class="tiny-label">Data & Observability</p>
-            <p>PostgreSQL, MongoDB, MySQL, Grafana, SonarQube, ETL Pipelines, OpenAI API</p>
-          </div>
-        </div>
-      </section>
-
-      <section id="certifications" class="panel panel-surface">
-        <div class="contain">
-          <p class="eyebrow">Certifications</p>
-          <h2>Proof of continuous learning.</h2>
-          <p>I keep formal training current so architecture and cloud guidance stays production-ready.</p>
-          <div class="cert-grid">
-            <article class="card" data-elevation="1">
-              <p class="tiny-label">Udemy · Mar 2024</p>
-              <h3>Software Architecture & Technology of Large-Scale Systems</h3>
-              <p>Deep dive into resilient distributed systems, domain-driven design, and cost-aware scaling patterns.</p>
-              <ul class="list-check">
-                <li>Codified reference diagrams for service decomposition.</li>
-                <li>Benchmarked caching and messaging strategies for fintech stacks.</li>
-              </ul>
-              <p class="tiny-label">Credential ID: UC-af61da2d-f12c-4dcb-96d1-7e2a5aca8163</p>
-            </article>
-            <article class="card" data-elevation="1">
-              <p class="tiny-label">Udemy · Jan 2024</p>
-              <h3>Ultimate AWS Certified Developer Associate (DVA-C02)</h3>
-              <p>Hands-on labs covering serverless, containerized, and event-driven patterns for developer productivity.</p>
-              <ul class="list-check">
-                <li>Automated IaC guardrails and CI/CD hygiene.</li>
-                <li>Optimized Lambda + API Gateway patterns for low-latency fintech flows.</li>
-              </ul>
-              <p class="tiny-label">Credential ID: UC-9b8c77a3-9a2f-41d0-811b-78319b5d20b8</p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section id="contact" class="panel panel-cta">
-        <div class="contain">
-          <div>
-            <p class="eyebrow">Contact</p>
-            <h2>Open to senior backend, platform, and software engineering roles.</h2>
-            <p>
-              I’m currently most interested in senior software engineering roles where backend systems, distributed
-              workflows, reliability, and product delivery all matter. Send a note with the scope, technical challenges,
-              and team context.
-            </p>
-          </div>
-          <div class="cta-card" data-elevation="2">
-            <a class="btn btn-primary" href="mailto:sedem.amekpewu.3@gmail.com">Email Sedem</a>
-            <a class="btn btn-ghost" href="https://www.linkedin.com/in/sedemquame" target="_blank" rel="noopener"
-              >LinkedIn</a
-            >
-            <a class="btn btn-ghost" href="https://github.com/SedemQuame" target="_blank" rel="noopener">GitHub</a>
-            <a class="btn btn-text" href="https://x.com/SedemQuame" target="_blank" rel="noopener"
-              >@SedemQuame</a
-            >
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <div class="contain">
-        <p>© <span id="year"></span> Sedem Quame Amekpewu · Built with purposeful, responsive design principles.</p>
+        <figure class="portrait">
+          <img src="images/portraits/sedem-quame.webp" width="940" height="940" fetchpriority="high" alt="Sedem Quame Amekpewu wearing a pinstripe suit">
+          <figcaption><span><svg class="icon" aria-hidden="true"><use href="#pin"/></svg>Accra, Ghana</span><time id="clock" aria-label="Local time in Accra">GMT</time></figcaption>
+        </figure>
       </div>
-    </footer>
+    </section>
 
-    <script>
-      document.getElementById('year').textContent = new Date().getFullYear();
-    </script>
-  </body>
+    <section class="wrap section work" id="projects" aria-labelledby="projects-title">
+      <div class="section-head">
+        <h2 id="projects-title">Selected projects</h2>
+        <button class="text-link" id="toggle-projects" hidden aria-expanded="false" aria-controls="other-projects"><span>View all projects</span><svg class="icon" aria-hidden="true"><use href="#down"/></svg></button>
+      </div>
+      <div class="featured">
+        <a class="project" href="projects/cups-and-giggles.html">
+          <div class="cover cups">
+            <img src="images/apps/cups-home-cover.webp" width="360" height="1134" alt="Cups and Giggles game selection screen" loading="lazy">
+            <img src="images/apps/cups-lobby-cover.webp" width="360" height="858" alt="A party room in Cups and Giggles" loading="lazy">
+          </div>
+          <h3>Cups and Giggles <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></h3>
+          <p>A multiplayer party game where friends join a room to play charades, trivia and drawing games.</p>
+          <small>Flutter · Go · WebSockets</small>
+        </a>
+        <a class="project" href="projects/maaze-game.html">
+          <div class="cover maaze">
+            <img src="images/apps/maaze-chase.webp" width="1100" height="1100" alt="A green tank navigating a maze with enemy tanks in pursuit" loading="lazy">
+          </div>
+          <h3>Maaze <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></h3>
+          <p>A 3D maze shooter with 48+ levels. Players dodge enemies and race to the exit.</p>
+          <small>Unity · C# · Blender</small>
+        </a>
+        <a class="project" href="projects/newredo-love-exploring.html">
+          <div class="cover exploring">
+            <img src="images/apps/newredo-love-exploring-official.jpg" width="3452" height="2000" alt="A dinosaur appearing in a park in the Love Exploring app" loading="lazy">
+          </div>
+          <h3>Love Exploring <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></h3>
+          <p>GPS-guided trails and augmented reality experiences for over 40,000 mobile users.</p>
+          <small>Swift · Kotlin · Unity · Laravel</small>
+        </a>
+        <a class="project" href="projects/fido-experience.html">
+          <div class="cover fido">
+            <div class="browser-shot"><img src="images/apps/fido-cover.webp" alt="Fido’s Ghana homepage" width="1080" height="622" loading="lazy"></div>
+          </div>
+          <h3>Fido <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></h3>
+          <p>Loan APIs, SMS and USSD services for customers in Ghana and Uganda.</p>
+          <small>Node.js · AWS · PostgreSQL</small>
+        </a>
+        <a class="project" href="projects/memory-rush.html">
+          <div class="cover memory">
+            <img src="images/apps/memory-cover.webp" width="700" height="700" alt="The green and orange tile grid in Memory Rush" loading="lazy">
+          </div>
+          <h3>Memory Rush <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></h3>
+          <p>A mobile puzzle game where players study a path of tiles, then retrace it from memory.</p>
+          <small>Unity · C# · iOS</small>
+        </a>
+        <a class="project" href="projects/sparkhouse-platform.html">
+          <div class="cover supercash">
+            <div class="browser-shot"><img src="images/apps/supercash-cover.webp" width="1080" height="625" alt="SuperCash homepage with the jackpot and featured games" loading="lazy"></div>
+          </div>
+          <h3>SuperCash <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></h3>
+          <p>Shared wallets, referral rewards and payouts across web and USSD.</p>
+          <small>Backend APIs · Payments · USSD</small>
+        </a>
+      </div>
+      <div id="other-projects" class="project-list">
+        <a href="projects/autonomous-ai-ops.html"><strong>AI evaluation platform</strong><span>Testing AI agents · Python and FastAPI</span></a>
+        <a href="projects/newsfoldr-ai.html"><strong>NewsFoldr</strong><span>AI news aggregation · 10,000+ articles a day</span></a>
+        <a href="projects/bet-tipster-platform.html"><strong>Bet Tipster</strong><span>Trading signals · Microservices and escrow</span></a>
+        <a href="projects/renmo-experience.html"><strong>Renmo</strong><span>Monthly rent payments · React</span></a>
+        <a href="projects/awaybus-platform.html"><strong>AwayBus</strong><span>Intercity bookings · React and Node.js</span></a>
+        <a href="projects/eros-app.html"><strong>Eros</strong><span>Dating app · Android</span></a>
+      </div>
+    </section>
+
+    <section class="wrap section split" id="experience" aria-labelledby="experience-title">
+      <div><h2 id="experience-title">Experience</h2></div>
+      <div class="jobs">
+        <details open>
+          <summary><span>NewRedo<small>Full-stack Software Developer</small></span><time>Apr 2026 – Present</time></summary>
+          <p>I work on Love Exploring’s Android and iOS apps. I built guided walks that check GPS accuracy before unlocking stops, save progress and take visitors from a map into a Unity AR scene.</p>
+        </details>
+        <details>
+          <summary><span>Sparkhouse / SuperCash<small>Contract Full-stack Software Developer</small></span><time>Feb 2025 – Aug 2026</time></summary>
+          <p>I automated referrals and payouts across the web app, API and USSD service. I also added role-based access for operators and improved how wallets handle service outages.</p>
+        </details>
+        <details>
+          <summary><span>ByteBridge Consulting<small>Software Engineer</small></span><time>Oct 2025 – Apr 2026</time></summary>
+          <p>I worked on the STC bus application, designing parts of the backend, building features in Node.js and Next.js and documenting the system for the team taking it over.</p>
+        </details>
+        <details>
+          <summary><span>Turing<small>AI Engineer</small></span><time>Jun 2024 – Oct 2025</time></summary>
+          <p>I led a team of five engineers and built FastAPI replicas of services such as Slack and Jira so we could test how AI agents use tools. Automating data preparation in Python and SQL increased throughput by 30%.</p>
+        </details>
+        <details>
+          <summary><span>Fido<small>Software Engineer</small></span><time>Jan 2023 – Jan 2025</time></summary>
+          <p>I built loan APIs and automated SMS and USSD workflows that maintained 99.9% uptime. Connecting our CRM to reporting tools improved reporting accuracy by 40%.</p>
+        </details>
+        <details>
+          <summary><span>Bet Tipster<small>Founder &amp; Lead Engineer</small></span><time>Sep 2023 – May 2024</time></summary>
+          <p>I built a trading signals platform with escrow, authentication and event-driven services. I managed deployments across AWS and Heroku.</p>
+        </details>
+        <details>
+          <summary><span>Morgan Stanley / Turntabl<small>DevOps &amp; Software Engineer</small></span><time>Sep 2020 – Jan 2023</time></summary>
+          <p>I built dashboards and automated error classification for more than 200 developers. These tools cut production debugging time in half.</p>
+        </details>
+        <details>
+          <summary><span>Earlier work<small>Software development and teaching</small></span><time>2019 – 2022</time></summary>
+          <p>I built rent payment features for Renmo, developed the Unity game Maaze and taught web development and Python to more than 50 women at Developers in Vogue.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="wrap section split" id="research" aria-labelledby="research-title">
+      <div><h2 id="research-title">Research papers</h2></div>
+      <div class="research-copy">
+        <p class="statement">How can we tell when a language model is reliable enough to use in a real product?</p>
+        <p>I’m pursuing an MSc in Artificial Intelligence and Machine Learning at the University of Ghana. I’m looking for funded research opportunities in language model evaluation and reliable machine learning systems.</p>
+        <a class="text-link" href="mailto:sedem.amekpewu.3@gmail.com?subject=Funded%20research%20opportunity">Discuss research <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+        <!-- Add one article per paper in the list below. The empty message hides automatically. -->
+        <div id="papers" class="publication-list">
+          <!--
+          <article>
+            <h3><a href="DOI_OR_PDF_URL">Paper title</a></h3>
+            <p>Authors · Journal or preprint server · Year</p>
+          </article>
+          -->
+        </div>
+        <p class="empty"><svg class="icon" aria-hidden="true"><use href="#paper"/></svg> I’ll list my papers and preprints here as they become available.</p>
+      </div>
+    </section>
+
+    <section class="wrap section split" id="writing" aria-labelledby="writing-title">
+      <div><h2 id="writing-title">Writing</h2>
+        <a class="text-link" href="https://sedemquame.medium.com/" target="_blank" rel="noopener noreferrer">All articles on Medium <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+      <div class="articles">
+        <a href="https://medium.com/coinmonks/exploring-contract-options-strategies-on-deriv-8bdac42afa0f" target="_blank" rel="noopener noreferrer"><time datetime="2024-07-24">Jul 2024</time><strong>Exploring contract options strategies on Deriv</strong></a>
+        <a href="https://sedemquame.medium.com/i-automated-content-generation-for-my-newsletter-with-r-a-g-pipelines-633a39adb2f1" target="_blank" rel="noopener noreferrer"><time datetime="2024-02-03">Feb 2024</time><strong>How I automated my newsletter with RAG pipelines</strong></a>
+        <a href="https://sedemquame.medium.com/harnessing-the-openai-api-for-automated-personalized-newsletters-8fa3128f0922" target="_blank" rel="noopener noreferrer"><time datetime="2023-12-22">Dec 2023</time><strong>Personalized newsletters with the OpenAI API</strong></a>
+        <a href="https://sedemquame.medium.com/building-business-solutions-with-llms-181ead0a4a51" target="_blank" rel="noopener noreferrer"><time datetime="2023-12-02">Dec 2023</time><strong>Building business solutions with LLMs</strong></a>
+      </div>
+    </section>
+
+    <section class="wrap section split" id="certifications" aria-labelledby="education-title">
+      <div><h2 id="education-title">Education</h2></div>
+      <div class="education">
+        <h3>University of Ghana</h3>
+        <p>MSc Artificial Intelligence and Machine Learning · In progress</p>
+        <p>BSc Computer Engineering · 2020</p>
+        <h3>Professional development</h3>
+        <p><a href="https://www.udemy.com/certificate/UC-af61da2d-f12c-4dcb-96d1-7e2a5aca8163/" target="_blank" rel="noopener noreferrer">Software Architecture &amp; Technology of Large-Scale Systems</a> · Udemy, 2024</p>
+        <p><a href="https://www.udemy.com/certificate/UC-9b8c77a3-9a2f-41d0-811b-78319b5d20b8/" target="_blank" rel="noopener noreferrer">Ultimate AWS Certified Developer Associate course</a> · Udemy, 2024</p>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="wrap">
+      <div class="outro">
+        <h2>Get in touch<span>.</span></h2>
+        <a class="email" href="mailto:sedem.amekpewu.3@gmail.com">sedem.amekpewu.3@gmail.com <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+      <div class="fineprint">
+        <p>© <span id="year">2026</span> Sedem Quame Amekpewu</p>
+        <div><a href="https://github.com/SedemQuame" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#github"/></svg>GitHub</a><a href="https://www.linkedin.com/in/sedemquame/" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#linkedin"/></svg>LinkedIn</a><a href="https://x.com/SedemQuame" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#x-social"/></svg>X</a></div>
+        <a href="#top">Back to top <svg class="icon up" aria-hidden="true"><use href="#down"/></svg></a>
+      </div>
+    </div>
+  </footer>
+</body>
 </html>
